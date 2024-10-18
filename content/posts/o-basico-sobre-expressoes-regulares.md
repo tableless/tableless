@@ -98,6 +98,7 @@ Existem alguns sites pra facilitar a criação e o debug das expressões regular
 
   * <https://regex101.com/r/vS7vZ3/224#javascript>
   * <https://rubular.com>
+  * <https://extendsclass.com/regex-tester.html>
 
   * <https://aprenda.vidageek.net/aprenda/regex>
   * <https://turing.com.br/material/regex/introducao.html#>
